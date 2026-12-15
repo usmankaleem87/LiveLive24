@@ -727,7 +727,7 @@ def generate_playlist():
             if req_headers.get("User-Agent"):
                 lines.append(f"#EXTVLCOPT:http-user-agent={req_headers['User-Agent']}")
             if req_headers.get("Referer"):
-                lines.append(f"#EXTVLCOPT:http-referer={req_headers['Referer']}")
+                lines.append(f"#EXTVLCOPT:http-referrer={req_headers['Referer']}")
             if req_headers.get("Origin"):
                 lines.append(f"#EXTVLCOPT:http-origin={req_headers['Origin']}")
             lines.append("#KODIPROP:inputstream.adaptive.manifest_type=hls")
