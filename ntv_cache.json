@@ -12,7 +12,7 @@
       {
         "source": "falcon",
         "id": "ic_5808382-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4660112.m3u8%3FtxSecret%3De80eeb7a44b93e7a3e844d23c884a90c%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4660112.m3u8%3FtxSecret%3D81ffaac37a6572fa997a88483198a9a7%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -30,7 +30,7 @@
       {
         "source": "falcon",
         "id": "ic_6204765-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4609732.m3u8%3FtxSecret%3De984c7e24e593d1d941174d02781efd6%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4609732.m3u8%3FtxSecret%3D4ad4b2fe56cc36194656fb9e5469675f%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -48,7 +48,7 @@
       {
         "source": "falcon",
         "id": "ic_6229857-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4570784.m3u8%3FtxSecret%3D217355ca9b42c495e67543d14b0204ff%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4570784.m3u8%3FtxSecret%3Dcaf98938cf18028cdc513658b11d5f41%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -66,7 +66,7 @@
       {
         "source": "falcon",
         "id": "ic_6199046-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673775.m3u8%3FtxSecret%3D94cfcb0ead598c92eab0ff4a1acd5c79%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673775.m3u8%3FtxSecret%3D78f75e3266d35229fd7936a48c6dc611%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -84,25 +84,7 @@
       {
         "source": "falcon",
         "id": "ic_6199058-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673765.m3u8%3FtxSecret%3Dae97fec433b45fc472d475ba32ff462c%26txTime%3D6B213D92",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6003056",
-    "title": "Seoul SK Knights vs Suwon KT Sonicboom",
-    "category": "Basketball",
-    "tournament": "Korea Basketball",
-    "date": 1797325200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6003056-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3933957.m3u8%3FtxSecret%3D1b8d8fdd077b97a730b0cbe76a825ed6%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673765.m3u8%3FtxSecret%3Dc8a07b0717172a72e5d15b85c8b11c45%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -120,7 +102,7 @@
       {
         "source": "falcon",
         "id": "ic_6204828-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3934959.m3u8%3FtxSecret%3D79623654e807abd42df9e4fdb3b04412%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3934959.m3u8%3FtxSecret%3D68f359ab21c054c19673296ad8b8bbd2%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -138,7 +120,7 @@
       {
         "source": "falcon",
         "id": "ic_6204833-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3934810.m3u8%3FtxSecret%3D4d71a22c159ad92f2f667d384d16972e%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3934810.m3u8%3FtxSecret%3Db02de867eba7d5a5b5cdada1e21d80d9%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -156,7 +138,7 @@
       {
         "source": "falcon",
         "id": "ic_6224316-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3964334.m3u8%3FtxSecret%3D401091cb6f36a9f988eecd503f9a2f5c%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3964334.m3u8%3FtxSecret%3D8969186eba7dc58eb967644cde2f229a%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -174,7 +156,7 @@
       {
         "source": "falcon",
         "id": "ic_6204766-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958961.m3u8%3FtxSecret%3D46237d069885bd2f2b1291b77a92fdac%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958961.m3u8%3FtxSecret%3D589b5c90954875cf7b144dba41863054%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -192,7 +174,7 @@
       {
         "source": "falcon",
         "id": "ic_6204767-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958962.m3u8%3FtxSecret%3D8013a91d9f73f7ed1f8f51a79dcfc2b0%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958962.m3u8%3FtxSecret%3Defcfa001b3362b9455d551a1db040a87%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -210,7 +192,7 @@
       {
         "source": "falcon",
         "id": "ic_6204768-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958963.m3u8%3FtxSecret%3D45579787c90474f0b529a92a1fef83e0%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958963.m3u8%3FtxSecret%3D9a64d807d07d18b7529e2efa1852ce75%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -228,7 +210,7 @@
       {
         "source": "falcon",
         "id": "ic_6204769-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958964.m3u8%3FtxSecret%3D2bc13eef8cf62bf95bb55658222fe633%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958964.m3u8%3FtxSecret%3D22f66a5acae202d327e596a98b81b8a6%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -246,7 +228,7 @@
       {
         "source": "falcon",
         "id": "ic_6204771-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3960600.m3u8%3FtxSecret%3D6925981e958ff46778be0ca013fb55dd%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3960600.m3u8%3FtxSecret%3D17027dbd78cd78631f169bbf3943d357%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -264,7 +246,7 @@
       {
         "source": "falcon",
         "id": "ic_6004426-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3941169.m3u8%3FtxSecret%3D5f089e137320b15b2b3ad800975399ba%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3941169.m3u8%3FtxSecret%3Df971ca06c2a5f2786dcc17127bec8403%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -282,7 +264,7 @@
       {
         "source": "falcon",
         "id": "ic_6004427-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3941170.m3u8%3FtxSecret%3D7f00bf14de6e910a3f48ccbe207534cc%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3941170.m3u8%3FtxSecret%3Dbf74186ed63b577b173185c64254dba3%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -300,7 +282,7 @@
       {
         "source": "falcon",
         "id": "ic_6244054-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-3-5577725.m3u8%3FtxSecret%3D21e9dc77b92208c2a5ad6c72d7982f96%26txTime%3D6B213D92",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-3-5577725.m3u8%3FtxSecret%3Dbec411c9a69d75f023e5c0c2dc75614c%26txTime%3D6B213DCE",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -319,24 +301,6 @@
         "source": "falcon",
         "id": "ic_6263975-ch1",
         "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Ftg-14%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263815",
-    "title": "Chelsea FC vs West Ham United",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC24 Premier",
-    "date": 1797330600000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263815-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Ftg-05%2Fplaylist.m3u8",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -756,24 +720,6 @@
     ]
   },
   {
-    "id": "ic_6263758",
-    "title": "Fulham FC vs Brighton & Hove Albion FC",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC25 Premier",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263758-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-06%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
     "id": "ic_6263860",
     "title": "Al Hilal vs Damac FC",
     "category": "E-Soccer",
@@ -1098,19 +1044,55 @@
     ]
   },
   {
-    "id": "ic_6263528",
-    "title": "Meralco Bolts vs TNT Tropang Giga",
-    "category": "E-Basketball",
-    "tournament": "VS-FB Exclusive PBA Philippine",
-    "date": 1797329814000,
+    "id": "ic_6264007",
+    "title": "Man. United vs Arsenal FC",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive FA",
+    "date": 1797331520000,
     "popular": false,
     "live": true,
     "status": "live",
     "sources": [
       {
         "source": "falcon",
-        "id": "ic_6263528-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F525F0B20-EEE5-4E55-8444-47D610EBE059%2Findex.ll.m3u8",
+        "id": "ic_6264007-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F18F0121A-3ED7-40EE-A0CF-895684A26A57%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264216",
+    "title": "Everton (Nyvex) vs Crystal Palace (Skillz)",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Valhalla Cup",
+    "date": 1797331560000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264216-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FA8A4E3E9-7FFE-4103-8D53-3296FF8619A5%2Findex.ll.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263845",
+    "title": "France vs Argentina",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Absolute Legends eFootball",
+    "date": 1797331620000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263845-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F40C1D0DE-B4F2-4C99-A667-2C3BEA38EE98%2Findex.ll.m3u8",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -1291,6 +1273,24 @@
         "source": "falcon",
         "id": "ic_6263613-ch1",
         "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-03%2Fplaylist.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263721",
+    "title": "Fenerbahçe Istanbul vs Galatasaray Nef",
+    "category": "E-Basketball",
+    "tournament": "VS-FB Exclusive Super",
+    "date": 1797331494000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263721-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F72D29274-1EA3-4472-A3A7-0DCE60EFE3BD%2Findex.ll.m3u8",
         "channelName": "Stream SD [en]"
       }
     ]
