@@ -114,7 +114,7 @@ def unwrap_nested_url_param(url: str, max_depth: int = 4) -> str:
     return current
 
 
-# ==================== EXTRACTION (PORTED FROM API.PHP) ====================
+# ==================== EXTRACTION ====================
 
 def extract_livelive_test_player(raw_input: str):
     raw = str(raw_input or "").replace("\\/", "/").strip()
@@ -629,7 +629,6 @@ def generate_playlist():
 
     events.sort(key=sort_key)
 
-    # Collect unique raw source URLs across active events
     raw_urls = set()
     for event in events:
         if not isinstance(event, dict) or not isinstance(event.get("sources"), list):
@@ -719,19 +718,32 @@ def generate_playlist():
             logo_url = resolve_event_logo(event, src)
             display_title = f"{status_badge} {time_str} - {title} ({ch_name})"
 
+            ua = req_headers.get("User-Agent", UA)
+            ref = req_headers.get("Referer", "")
+            orig = req_headers.get("Origin", "")
+
+            pipe_parts = []
+            if ref:
+                pipe_parts.append(f"Referer={quote(ref, safe=':/')}")
+            if orig:
+                pipe_parts.append(f"Origin={quote(orig, safe=':/')}")
+            if ua:
+                pipe_parts.append(f"User-Agent={quote(ua, safe='')}")
+            pipe_suffix = ("|" + "&".join(pipe_parts)) if pipe_parts else ""
+
             lines.append(
                 f'#EXTINF:-1 tvg-id="" tvg-name="{display_title}" '
                 f'group-title="{group_title}" tvg-logo="{logo_url}" '
+                f'http-referrer="{ref}" http-user-agent="{ua}" '
                 f'live="{is_live_attr}",{display_title}'
             )
-            if req_headers.get("User-Agent"):
-                lines.append(f"#EXTVLCOPT:http-user-agent={req_headers['User-Agent']}")
-            if req_headers.get("Referer"):
-                lines.append(f"#EXTVLCOPT:http-referrer={req_headers['Referer']}")
-            if req_headers.get("Origin"):
-                lines.append(f"#EXTVLCOPT:http-origin={req_headers['Origin']}")
-            lines.append("#KODIPROP:inputstream.adaptive.manifest_type=hls")
-            lines.append(dest_url)
+            if ua:
+                lines.append(f"#EXTVLCOPT:http-user-agent={ua}")
+            if ref:
+                lines.append(f"#EXTVLCOPT:http-referrer={ref}")
+            if orig:
+                lines.append(f"#EXTVLCOPT:http-origin={orig}")
+            lines.append(f"{dest_url}{pipe_suffix}")
             ch_count += 1
             emitted += 1
 
