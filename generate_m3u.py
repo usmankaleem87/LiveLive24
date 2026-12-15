@@ -6,7 +6,7 @@ import re
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
-from urllib.parse import urlencode, urlparse, parse_qs, urlunparse
+from urllib.parse import parse_qs, urlencode, urlparse, urlunparse
 from zoneinfo import ZoneInfo
 
 import requests
@@ -131,13 +131,12 @@ def extract_event_sources(event: dict) -> list[dict]:
 
 def resolve_seckey_stream(slug_or_url: str) -> dict | None:
     """
-    Resolves slug -> sportsframe.me/a/<slug> -> posamari.me/sd0embed/<gc> -> seckyes.cc handshake -> final m3u8/ts URL
+    Resolves slug -> sportsframe.me/a/<slug> -> posamari.me/sd0embed/<gc> -> seckyes.cc handshake -> verified #EXTM3U URL
     """
     raw = str(slug_or_url or "").strip()
     if not raw:
         return None
 
-    # Already a direct manifest URL
     if re.match(r"^https?://", raw, re.I) and (".m3u8" in raw or ".mpd" in raw):
         p = urlparse(raw)
         orig = f"{p.scheme}://{p.netloc}"
@@ -182,7 +181,6 @@ def resolve_seckey_stream(slug_or_url: str) -> dict | None:
     if not frame_html:
         return None
 
-    # Parse <script ... data-pldm="..." data-pid="..." data-play="..." data-gc="..." data-player="...">
     m_tag = re.search(r"<script[^>]+data-pldm[^>]*>", frame_html, re.I)
     if not m_tag:
         return None
@@ -239,7 +237,6 @@ def resolve_seckey_stream(slug_or_url: str) -> dict | None:
     except Exception:
         return None
 
-    # Parse window.SecKeyPlayerConfig["..."] = { ... };
     m_sec = re.search(
         r'window\.SecKeyPlayerConfig\[["\'][^"\']+["\']\]\s*=\s*(\{.*?\});',
         embed_html,
@@ -260,7 +257,7 @@ def resolve_seckey_stream(slug_or_url: str) -> dict | None:
     if not url_source:
         return None
 
-    # Step 3: Authorize session on secTokenUrl (e.g. https://seckyes.cc) to get active device_id
+    # Step 3: Authorize session on secTokenUrl (e.g. https://seckyes.cc)
     device_id = str(sec_cfg.get("device_id") or "")
     if sec_token_url and csrf_tok:
         token_params = {
@@ -292,7 +289,7 @@ def resolve_seckey_stream(slug_or_url: str) -> dict | None:
         except Exception:
             pass
 
-    # Step 4: Set u_id on urlSource and return direct stream + matching Origin/Referer
+    # Step 4: Set u_id on urlSource
     parsed_src = urlparse(url_source)
     q_dict = parse_qs(parsed_src.query, keep_blank_values=True)
     if device_id:
@@ -305,6 +302,24 @@ def resolve_seckey_stream(slug_or_url: str) -> dict | None:
         urlencode(q_dict, doseq=True),
         parsed_src.fragment,
     ))
+
+    # Step 5: Verify the resolved manifest returns #EXTM3U (not 403 JSON/HTML)
+    stream_headers = {
+        "User-Agent": UA,
+        "Referer": f"{embed_base}/",
+        "Origin": embed_base,
+    }
+    try:
+        chk = sess.get(final_stream_url, headers=stream_headers, timeout=10, stream=True)
+        first_bytes = next(chk.iter_content(chunk_size=512), b"")
+        chk.close()
+        body_head = first_bytes.decode("utf-8", errors="ignore").lstrip()
+        if chk.status_code not in (200, 206) or not body_head.startswith("#EXTM3U"):
+            print(f"[WARN] Manifest check failed ({chk.status_code}) for {slug}: {body_head[:120]}")
+            return None
+    except Exception as exc:
+        print(f"[WARN] Manifest request error for {slug}: {exc}")
+        return None
 
     return {
         "url": final_stream_url,
@@ -448,7 +463,6 @@ def generate_playlist():
 
     events.sort(key=sort_key)
 
-    # Collect unique slugs/links across active events and resolve them concurrently
     raw_targets = set()
     for event in events:
         if not isinstance(event, dict):
@@ -554,6 +568,7 @@ def generate_playlist():
             lines.append(f"#EXTVLCOPT:http-user-agent={UA}")
             lines.append(f"#EXTVLCOPT:http-referer={resolved['referer']}")
             lines.append(f"#EXTVLCOPT:http-origin={resolved['origin']}")
+            lines.append("#KODIPROP:inputstream.adaptive.manifest_type=hls")
             lines.append(stream_url)
             ch_count += 1
             emitted_for_event += 1
