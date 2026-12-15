@@ -15,9 +15,9 @@ OUTPUT_M3U     = os.getenv("OUTPUT_M3U", "playlist.m3u")
 CACHE_JSON     = os.getenv("CACHE_JSON", "ntv_cache.json")
 TIMEZONE       = os.getenv("TIMEZONE", "Asia/Karachi")
 FEED_TIMEZONE  = os.getenv("FEED_TIMEZONE", "UTC")
-TIME_FORMAT    = "%I:%M %p"  # e.g. 08:30 PM (use "%H:%M" for 24-hour)
-LIVE_GRACE_MIN = 15
-LIVE_MAX_HOURS = 6
+TIME_FORMAT    = "%I:%M %p"
+LIVE_GRACE_MIN = 30
+LIVE_MAX_HOURS = 12
 INCLUDE_ENDED  = False
 MAX_WORKERS    = 12
 
@@ -66,6 +66,50 @@ def atomic_write(filepath: str, content: str):
     os.replace(tmp_file, filepath)
 
 
+def extract_events_list(decoded):
+    if isinstance(decoded, list):
+        return decoded
+    if isinstance(decoded, dict):
+        for key in ("events", "data", "matches", "schedule", "items", "streams", "channels"):
+            if isinstance(decoded.get(key), list):
+                return decoded[key]
+        # Handle dict keyed by category or event ID
+        vals = [v for v in decoded.values() if isinstance(v, dict)]
+        if vals:
+            return vals
+    return None
+
+
+def extract_event_sources(event: dict) -> list[dict]:
+    for key in ("sources", "streams", "channels", "links", "urls", "servers"):
+        val = event.get(key)
+        if isinstance(val, list) and val:
+            normalized = []
+            for item in val:
+                if isinstance(item, dict):
+                    normalized.append(item)
+                elif isinstance(item, str) and item.strip().startswith(("http://", "https://")):
+                    normalized.append({"url": item.strip()})
+            if normalized:
+                return normalized
+
+    # Fallback: single direct stream URL stored on the event object itself
+    for u_key in ("url", "streamUrl", "stream_url", "m3u8", "mpd", "file", "src", "link"):
+        u = str(event.get(u_key) or "").strip()
+        if u.startswith(("http://", "https://")):
+            return [event]
+
+    return []
+
+
+def extract_source_url(src: dict) -> str:
+    for key in ("url", "streamUrl", "stream_url", "m3u8", "mpd", "file", "src", "link", "hls", "dash"):
+        val = str(src.get(key) or "").strip()
+        if val.startswith(("http://", "https://")):
+            return val
+    return ""
+
+
 def fetch_feed(url: str):
     headers = {
         "User-Agent": UA,
@@ -76,16 +120,14 @@ def fetch_feed(url: str):
     }
     try:
         resp = requests.get(url, headers=headers, timeout=25)
+        print(f"[INFO] Feed HTTP {resp.status_code} ({len(resp.content)} bytes)")
         if resp.status_code == 200 and resp.text.strip():
             decoded = resp.json()
-            events = (
-                decoded["events"]
-                if isinstance(decoded, dict) and isinstance(decoded.get("events"), list)
-                else decoded
-            )
+            events = extract_events_list(decoded)
             if isinstance(events, list):
-                atomic_write(CACHE_JSON, json.dumps(events, indent=2, ensure_ascii=False))
+                atomic_write(CACHE_JSON, json.dumps(decoded, indent=2, ensure_ascii=False))
                 return events
+            print(f"[WARN] Unexpected JSON root type: {type(decoded).__name__} | keys={list(decoded.keys()) if isinstance(decoded, dict) else 'N/A'}")
     except Exception as exc:
         print(f"[WARN] Upstream fetch failed: {exc}")
 
@@ -93,9 +135,10 @@ def fetch_feed(url: str):
         try:
             with open(CACHE_JSON, "r", encoding="utf-8") as f:
                 cached = json.load(f)
-            if isinstance(cached, list):
+            events = extract_events_list(cached)
+            if isinstance(events, list):
                 print("[INFO] Using cached JSON fallback.")
-                return cached
+                return events
         except Exception as exc:
             print(f"[WARN] Cache read failed: {exc}")
 
@@ -103,12 +146,6 @@ def fetch_feed(url: str):
 
 
 def is_live_stream_available(raw_url: str, headers: dict) -> bool:
-    """
-    Used ONLY for LIVE events:
-      - Returns False (exclude) if upstream explicitly returns 404/410
-        or serves an empty / HTML 404 error body instead of a playlist/manifest.
-      - Returns True (keep) if 200/206 with valid manifest OR 403/timeout from runner IP.
-    """
     if not raw_url:
         return False
     try:
@@ -171,6 +208,8 @@ def parse_event_timestamp(raw_date):
         "%Y/%m/%d %H:%M",
         "%B %d, %Y %I:%M %p",
         "%b %d, %Y %I:%M %p",
+        "%d-%m-%Y %H:%M:%S",
+        "%d-%m-%Y %H:%M",
     ):
         try:
             dt = datetime.strptime(s, fmt).replace(tzinfo=ZoneInfo(FEED_TIMEZONE))
@@ -182,12 +221,14 @@ def parse_event_timestamp(raw_date):
 
 
 def resolve_event_state(event: dict, event_ts) -> str:
-    status = str(event.get("status") or "").strip().lower()
-    is_live_flag = bool(event.get("live"))
+    status = str(event.get("status") or event.get("state") or "").strip().lower()
+    is_live_flag = bool(event.get("live") or event.get("is_live") or event.get("isLive"))
     now = int(time.time())
 
-    if status in {"ended", "finished", "completed", "cancelled"}:
+    if status in {"ended", "finished", "completed", "cancelled", "past"}:
         return "ended"
+    if status == "live" or is_live_flag:
+        return "live"
 
     if event_ts is not None:
         if now > (event_ts + LIVE_MAX_HOURS * 3600):
@@ -196,8 +237,6 @@ def resolve_event_state(event: dict, event_ts) -> str:
             return "upcoming"
         return "live"
 
-    if status == "live" or is_live_flag:
-        return "live"
     return "upcoming"
 
 
@@ -221,7 +260,7 @@ def resolve_event_logo(event: dict, src: dict) -> str:
         if re.match(r"^https?://", u, re.IGNORECASE):
             return clean_m3u_text(u)
 
-    cat = str(event.get("category") or event.get("sport") or "").strip().lower()
+    cat = str(event.get("category") or event.get("sport") or event.get("group") or "").strip().lower()
     for key, logo_url in CATEGORY_LOGOS.items():
         if key != "default" and cat and key in cat:
             return logo_url
@@ -249,34 +288,35 @@ def generate_playlist():
     if not isinstance(events, list):
         raise RuntimeError("Failed to fetch JSON feed and no cache available.")
 
+    print(f"[INFO] Total raw items in feed: {len(events)}")
+    if events and isinstance(events[0], dict):
+        print(f"[INFO] Sample item keys: {list(events[0].keys())}")
+
     rank = {"live": 1, "upcoming": 2, "ended": 3}
 
     def sort_key(ev):
         if not isinstance(ev, dict):
             return (9, 0)
-        raw_d = ev.get("date") or ev.get("startTime") or ev.get("time")
+        raw_d = ev.get("date") or ev.get("startTime") or ev.get("start_time") or ev.get("start") or ev.get("time")
         ts = parse_event_timestamp(raw_d)
         state = resolve_event_state(ev, ts)
         return (rank.get(state, 9), ts or 0)
 
     events.sort(key=sort_key)
 
-    # Collect all unique LIVE stream URLs to validate concurrently before writing M3U
     live_check_targets = {}
     for event in events:
         if not isinstance(event, dict):
             continue
-        sources = event.get("sources")
-        if not isinstance(sources, list) or not sources:
+        sources = extract_event_sources(event)
+        if not sources:
             continue
-        raw_date = event.get("date") or event.get("startTime") or event.get("time")
+        raw_date = event.get("date") or event.get("startTime") or event.get("start_time") or event.get("start") or event.get("time")
         event_ts = parse_event_timestamp(raw_date)
         if resolve_event_state(event, event_ts) != "live":
             continue
         for src in sources:
-            if not isinstance(src, dict):
-                continue
-            raw_url = str(src.get("url") or src.get("streamUrl") or "").strip()
+            raw_url = extract_source_url(src)
             if raw_url and raw_url not in live_check_targets:
                 live_check_targets[raw_url] = build_source_headers(src)
 
@@ -299,21 +339,25 @@ def generate_playlist():
     live_count = 0
     up_count = 0
     ch_count = 0
+    skipped_ended = 0
+    skipped_no_sources = 0
     skipped_live_404 = 0
     seen_entries = set()
 
     for event in events:
         if not isinstance(event, dict):
             continue
-        sources = event.get("sources")
-        if not isinstance(sources, list) or not sources:
+        sources = extract_event_sources(event)
+        if not sources:
+            skipped_no_sources += 1
             continue
 
-        raw_date = event.get("date") or event.get("startTime") or event.get("time")
+        raw_date = event.get("date") or event.get("startTime") or event.get("start_time") or event.get("start") or event.get("time")
         event_ts = parse_event_timestamp(raw_date)
         state = resolve_event_state(event, event_ts)
 
         if state == "ended" and not INCLUDE_ENDED:
+            skipped_ended += 1
             continue
 
         if state == "live":
@@ -331,20 +375,17 @@ def generate_playlist():
         else:
             time_str = "TBA"
 
-        title = clean_m3u_text(event.get("title") or "Untitled Event")
-        category = clean_m3u_text(event.get("category") or event.get("sport") or "Sports")
+        title = clean_m3u_text(event.get("title") or event.get("name") or event.get("match") or "Untitled Event")
+        category = clean_m3u_text(event.get("category") or event.get("sport") or event.get("group") or "Sports")
         tournament = clean_m3u_text(event.get("tournament") or event.get("league") or "")
         group_title = f"{category} - {tournament}" if tournament else category
 
         emitted_for_event = 0
         for idx, src in enumerate(sources):
-            if not isinstance(src, dict):
-                continue
-            raw_url = str(src.get("url") or src.get("streamUrl") or "").strip()
+            raw_url = extract_source_url(src)
             if not raw_url:
                 continue
 
-            # Exclude 404 / dead streams ONLY for LIVE events
             if state == "live" and not live_status_cache.get(raw_url, True):
                 skipped_live_404 += 1
                 print(f"[SKIP 404 LIVE] {title} -> {raw_url}")
@@ -355,7 +396,7 @@ def generate_playlist():
                 continue
             seen_entries.add(dedup_key)
 
-            ch_name = clean_m3u_text(src.get("channelName") or src.get("name") or f"Stream {idx + 1}")
+            ch_name = clean_m3u_text(src.get("channelName") or src.get("name") or src.get("label") or f"Stream {idx + 1}")
             logo_url = resolve_event_logo(event, src)
             src_headers = build_source_headers(src)
 
@@ -383,6 +424,7 @@ def generate_playlist():
     print(
         f"[OK] Generated {OUTPUT_M3U} | Live: {live_count} | "
         f"Upcoming: {up_count} | Streams: {ch_count} | "
+        f"Skipped ended: {skipped_ended} | Skipped no_sources: {skipped_no_sources} | "
         f"Skipped 404 live: {skipped_live_404} ({now_local} {TIMEZONE})"
     )
 
