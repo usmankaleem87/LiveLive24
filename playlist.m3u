@@ -1,427 +1,433 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 02:05 PM - Kumamoto Volters vs Kagoshima Rebnise (Stream SD [en])" group-title="Basketball - Japan B. League" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 02:05 PM - Kumamoto Volters vs Kagoshima Rebnise (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3934959.m3u8?txSecret=16302c2fde8feeaa86384e2f67b0cd05&txTime=6B214242
+https://live.vivo155.com/live/sd-2-3934959.m3u8?txSecret=a12c940d0f5e4743dbe59c19b899e3ea&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 02:30 PM - Chanmari FC vs Gokulam Kerala FC (Stream SD [en])" group-title="Soccer - India" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 02:30 PM - Chanmari FC vs Gokulam Kerala FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-1-4660112.m3u8?txSecret=eef8b0d1bddaa8127e8d5c7aaf2247cf&txTime=6B214242
+https://live.vivo155.com/live/sd-1-4660112.m3u8?txSecret=4d482c5b32ed250deb6ae225eb4a0563&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 02:50 PM - Samira De Stefano vs Ekaterine Gorgodze (Stream SD [en])" group-title="Tennis - WTA - Limoges" tvg-logo="https://livelive24.com/favicon.ico" live="true",[LIVE] 02:50 PM - Samira De Stefano vs Ekaterine Gorgodze (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-3-5577725.m3u8?txSecret=94bf3e52a6bb25382ed00482d2c33875&txTime=6B214242
+https://live.vivo155.com/live/sd-3-5577725.m3u8?txSecret=181b09dfefa93036684a62a31622795f&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:00 PM - SC Farense U23 vs Felgueiras 1932 U23 (Stream SD [en])" group-title="Soccer - Portugal Liga Next Gen" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:00 PM - SC Farense U23 vs Felgueiras 1932 U23 (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-1-4609732.m3u8?txSecret=bb4125b138c540836c4f122c581b62fd&txTime=6B214242
+https://live.vivo155.com/live/sd-1-4609732.m3u8?txSecret=e94f783cfb980c68ce17b747399d81bc&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:00 PM - Genoa CFC U20 vs Cagliari Calcio U20 (Stream SD [en])" group-title="Soccer - Italy Campionato Primavera" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:00 PM - Genoa CFC U20 vs Cagliari Calcio U20 (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-1-4570784.m3u8?txSecret=ab7aaef6c1da40846e4e0ddd44109d3f&txTime=6B214242
+https://live.vivo155.com/live/sd-1-4570784.m3u8?txSecret=6cc59033bf9fc44027586ab6cc89e635&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:00 PM - Sisaket United FC vs Samui United (Stream SD [en])" group-title="Soccer - Thailand FA" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:00 PM - Sisaket United FC vs Samui United (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-1-4673775.m3u8?txSecret=8b3aaa6b032b1e4f707941c3ef1ef14a&txTime=6B214242
+https://live.vivo155.com/live/sd-1-4673775.m3u8?txSecret=df07b4b53e261d29485f56a727834ab6&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:30 PM - Ayutthaya United FC vs Bangkapi FC (Stream SD [en])" group-title="Soccer - Thailand FA" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:30 PM - Ayutthaya United FC vs Bangkapi FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-1-4673765.m3u8?txSecret=d1c10a3593bc5ab99d930374454dfe40&txTime=6B214242
+https://live.vivo155.com/live/sd-1-4673765.m3u8?txSecret=08f6428ad90f57f11b9f9c465288cbe7&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:30 PM - Hefei Culture and Tourism (w) vs Shanghai Baoshan Dahua Swordfish (w) (Stream SD [en])" group-title="Basketball - China" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:30 PM - Hefei Culture and Tourism (w) vs Shanghai Baoshan Dahua Swordfish (w) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3958961.m3u8?txSecret=c92c580b6e9c56f0bca6a38f29ab2966&txTime=6B214242
+https://live.vivo155.com/live/sd-2-3958961.m3u8?txSecret=08da6726be7015179a497740bfe9f5d7&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:30 PM - Shanxi Zhuye Qingjiu (w) vs Shandong High Speed (w) (Stream SD [en])" group-title="Basketball - China" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:30 PM - Shanxi Zhuye Qingjiu (w) vs Shandong High Speed (w) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3958962.m3u8?txSecret=9998e62f50d5a85bb5ca7ae6b70d9b58&txTime=6B214242
+https://live.vivo155.com/live/sd-2-3958962.m3u8?txSecret=58c96da5f2e1ced6501c6cff307b4209&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:30 PM - Shaanxi Tianze Red Wolves (w) vs Zhejiang Chouzhou Bank (w) (Stream SD [en])" group-title="Basketball - China" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:30 PM - Shaanxi Tianze Red Wolves (w) vs Zhejiang Chouzhou Bank (w) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3958963.m3u8?txSecret=0aad9a8041369f011993300e157c3901&txTime=6B214242
+https://live.vivo155.com/live/sd-2-3958963.m3u8?txSecret=13c317af2fef53ccec7ea19ae3b41678&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:30 PM - Fujian Zoten BC (w) vs Beijing Shougang (w) (Stream SD [en])" group-title="Basketball - China" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:30 PM - Fujian Zoten BC (w) vs Beijing Shougang (w) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3958964.m3u8?txSecret=b3e51b3c1b302ba43f653e53544b0141&txTime=6B214242
+https://live.vivo155.com/live/sd-2-3958964.m3u8?txSecret=927ed77a417e25a7f686cd127fe911dc&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:30 PM - Hubei Cultural Tourism vs Hangzhou Jingwei (Stream SD [en])" group-title="Basketball - China" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:30 PM - Hubei Cultural Tourism vs Hangzhou Jingwei (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3960599.m3u8?txSecret=e367852a5ec91dee9418eceed28d5d35&txTime=6B214242
+https://live.vivo155.com/live/sd-2-3960599.m3u8?txSecret=af8c06b931014d51f1f8e5e57cffbbde&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:30 PM - Hefei Kuangfeng vs Chongqing Suke Lions (Stream SD [en])" group-title="Basketball - China" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:30 PM - Hefei Kuangfeng vs Chongqing Suke Lions (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3960600.m3u8?txSecret=d7d518ef07adc99cde17088c46e57ce2&txTime=6B214242
+https://live.vivo155.com/live/sd-2-3960600.m3u8?txSecret=cbdd427fdca353b24ecc748da0de88dc&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:35 PM - Qingdao Eagles vs Xinjiang Flying Tigers (Stream SD [en])" group-title="Basketball - China" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:35 PM - Qingdao Eagles vs Xinjiang Flying Tigers (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3941169.m3u8?txSecret=e5acd18209f9f0853cf17d2b84b94a91&txTime=6B214242
+https://live.vivo155.com/live/sd-2-3941169.m3u8?txSecret=34fe7899512802a8a789adaa07c70a3e&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:35 PM - Shenzhen Leopards vs Shandong Hi Speed Kirin (Stream SD [en])" group-title="Basketball - China" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:35 PM - Shenzhen Leopards vs Shandong Hi Speed Kirin (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-2-3941170.m3u8?txSecret=c95563df71d9ea320cc8e55ac7fd63a4&txTime=6B214242
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:40 PM - New York Knicks vs Cleveland Cavaliers (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive 2K23" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:40 PM - New York Knicks vs Cleveland Cavaliers (Stream SD [en])
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://pull.wafrqa.com/live/gis-02/playlist.m3u8
+https://live.vivo155.com/live/sd-2-3941170.m3u8?txSecret=93d2f333464e1a1a0d274416f29f7abf&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:44 PM - Fenerbahçe Istanbul vs Galatasaray Nef (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive Super" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:44 PM - Fenerbahçe Istanbul vs Galatasaray Nef (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/72D29274-1EA3-4472-A3A7-0DCE60EFE3BD/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:46 PM - Rain or Shine Elasto Painters vs NLEX Road Warriors (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive PBA Philippine" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:46 PM - Rain or Shine Elasto Painters vs NLEX Road Warriors (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/525F0B20-EEE5-4E55-8444-47D610EBE059/index.ll.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:50 PM - Canada vs Qatar (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 World Cup" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:50 PM - Canada vs Qatar (Stream SD [en])
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://pull.wafrqa.com/live/tg-14/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:50 PM - Manchester United vs Luton Town (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24 Premier" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:50 PM - Manchester United vs Luton Town (Stream SD [en])
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://pull.wafrqa.com/live/tg-05/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:50 PM - Paris Saint Germain vs OGC Nice (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24 Ligue" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:50 PM - Paris Saint Germain vs OGC Nice (Stream SD [en])
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://pull.wafrqa.com/live/gis-09/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:50 PM - Tianjin JMT FC vs Henan FC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:50 PM - Tianjin JMT FC vs Henan FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/tg-11/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:50 PM - Argentinos Jrs. vs Newell's (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 Liga Profesional de" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:50 PM - Argentinos Jrs. vs Newell's (Stream SD [en])
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://pull.wafrqa.com/live/gis-23/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:51 PM - Budućnost Voli Podgorica vs Crvena Zvezda (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:51 PM - Budućnost Voli Podgorica vs Crvena Zvezda (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/F155E253-C562-4626-8DED-5DE90EAF9CD5/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:51 PM - Finland vs Sweden (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive FIBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:51 PM - Finland vs Sweden (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/DEEEC999-A99D-4373-AB40-523A9EFEB9E3/index.ll.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:51 PM - Inter vs Milan (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Coppa" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:51 PM - Inter vs Milan (Stream SD [en])
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://cdn.vpplayer.tech/agmipoal/hub/801EE849-4265-4450-9EE3-2EE4CB1A7F50/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:52 PM - Zhejiang Chouzhou vs Xinjiang (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:52 PM - Zhejiang Chouzhou vs Xinjiang (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/2B1DE9C3-E59B-42BA-991F-AC20B8433191/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:54 PM - Brazil vs Argentina (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive FIBA" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:54 PM - Brazil vs Argentina (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/565C9C03-4340-4734-AF9F-5B8B815B66A0/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:54 PM - Grêmio vs Atlético-GO (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Copa do" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:54 PM - Grêmio vs Atlético-GO (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/A0A4AFEB-8144-4881-8135-957E4380AC12/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:54 PM - Yokohama F･M vs H.Consa.Sapporo (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive J1" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:54 PM - Yokohama F･M vs H.Consa.Sapporo (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/DE54F27E-0DAF-4D38-8389-0DAE11274390/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:54 PM - Fluminense vs Newell's (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Copa" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:54 PM - Fluminense vs Newell's (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/80617305-4FBF-4301-B23E-71F5734F027A/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:55 PM - Meizhou Hakka FC vs Shanghai Shenhua (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:55 PM - Meizhou Hakka FC vs Shanghai Shenhua (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/tg-07/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:55 PM - VfB Stuttgart vs Atlético de Madrid (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24 Champions" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:55 PM - VfB Stuttgart vs Atlético de Madrid (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/tg-01/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:55 PM - Venezia vs Latium (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 Serie" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:55 PM - Venezia vs Latium (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-26/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:55 PM - Stade Brestois 29 vs Montpellier HSC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 Ligue" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:55 PM - Stade Brestois 29 vs Montpellier HSC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-24/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:56 PM - Paris Saint-Germain (Bella Neko) vs Barcelona (Poppy) (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Absolute Legends eFootball" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:56 PM - Paris Saint-Germain (Bella Neko) vs Barcelona (Poppy) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/BC21CFF1-C925-4916-BA03-3BED488603FD/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:56 PM - Spain vs Germany (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Absolute Legends eFootball" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:56 PM - Spain vs Germany (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/990206DF-C155-4572-BD68-F829F4E85B26/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:56 PM - Galatasaray vs Başakşehir FK (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Turkish" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:56 PM - Galatasaray vs Başakşehir FK (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/2B23CB04-0F4B-46D7-B720-09C63BCF94CE/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:57 PM - Barca eSports vs Atlético de Madrid (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Copa del" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:57 PM - Barca eSports vs Atlético de Madrid (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/6A80C080-403A-41CF-84C7-11619814C2D8/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:59 PM - Brooklyn Nets (Tyler) vs Golden State Warriors (Larry) (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive Valhalla" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:59 PM - Brooklyn Nets (Tyler) vs Golden State Warriors (Larry) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/80C8A59A-7D36-4A43-901F-96193260AC56/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:59 PM - New York Knicks (Devin) vs Los Angeles Lakers (Jimmy) (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive Valhalla" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 03:59 PM - New York Knicks (Devin) vs Los Angeles Lakers (Jimmy) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/9909E3DA-BF92-43D7-A6F6-66288C6F2CB3/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 03:59 PM - Borussia Dortmund vs Eintracht Frankfurt (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 03:59 PM - Borussia Dortmund vs Eintracht Frankfurt (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/64478FC4-908A-4451-86C3-B3E9DDC094A8/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Chiangrai United vs Mahasarakham SBT FC (Stream SD [en])" group-title="Soccer - Thailand FA" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Chiangrai United vs Mahasarakham SBT FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://live.vivo155.com/live/sd-1-4673767.m3u8?txSecret=a72ae396ca587cd1c17a7dfea7699603&txTime=6B214242
+https://live.vivo155.com/live/sd-1-4673767.m3u8?txSecret=c6b598dcf6dc3ce52e026e5de0c57a06&txTime=6B2142F6
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Liverpool vs Bayern (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Absolute Legends eFootball" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Liverpool vs Bayern (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/57211266-E74D-4CDA-BB6F-BB558DE49F93/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Portugal (Manuel) vs Italy (Francesca) (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Absolute Legends eFootball" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Portugal (Manuel) vs Italy (Francesca) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/51F22180-17B7-4853-A618-D13748EFA62A/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Chelsea (Zaroth) vs Arsenal (Nyvex) (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Valhalla Cup" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Chelsea (Zaroth) vs Arsenal (Nyvex) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/A8A4E3E9-7FFE-4103-8D53-3296FF8619A5/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Switzerland vs Brazil (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 World Cup" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Switzerland vs Brazil (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/tg-04/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Spain vs Belgium (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 World Cup" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Spain vs Belgium (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-08/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Jordan vs Argentina (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 World Cup" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Jordan vs Argentina (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-27/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - AFC Bournemouth vs Sheffield Utd (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24 Premier" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - AFC Bournemouth vs Sheffield Utd (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-01/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - VfL Bochum vs RB Leipzig (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - VfL Bochum vs RB Leipzig (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/tg-02/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Los Angeles FC vs Chicago Fire FC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24 Major League" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Los Angeles FC vs Chicago Fire FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-04/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Ipswich Town vs Manchester City FC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 Premier" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Ipswich Town vs Manchester City FC (Stream SD [en])
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-https://pull.wafrqa.com/live/gis-06/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Al Okhdood vs Al Shabab (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24 Roshn Saudi" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Al Okhdood vs Al Shabab (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-34/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Rayo Vallecano vs CA Osasuna (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Rayo Vallecano vs CA Osasuna (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-31/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Wuhan Three Towns vs Cangzhou FC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Wuhan Three Towns vs Cangzhou FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-11/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - 1. FC Heidenheim vs Frankfurt (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - 1. FC Heidenheim vs Frankfurt (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-17/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Gangwon FC vs Ulsan HD FC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 K League" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:00 PM - Gangwon FC vs Ulsan HD FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-29/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Houston Rockets vs Miami Heat (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive 2K23" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 04:00 PM - Houston Rockets vs Miami Heat (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/tg-03/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:00 PM - Flamengo Rio de Janeiro vs R10 Score Vasco da Gama (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 04:00 PM - Flamengo Rio de Janeiro vs R10 Score Vasco da Gama (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/2EDA1AE8-3797-49AD-9BB0-5FBB9A4C3954/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:01 PM - Arsenal FC vs Chelsea FC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive FA" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:01 PM - Arsenal FC vs Chelsea FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/18F0121A-3ED7-40EE-A0CF-895684A26A57/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:01 PM - Necaxa vs Cruz Azul (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Liga" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:01 PM - Necaxa vs Cruz Azul (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/5FA6E856-038D-49CA-9609-B26BDF4AA339/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:01 PM - UCAM Murcia vs Casademont Zaragoza (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive Liga" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 04:01 PM - UCAM Murcia vs Casademont Zaragoza (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/3988D7F8-1043-4E22-81DB-390CC9967AB9/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:04 PM - Netherlands vs Mexico (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Absolute Legends eFootball" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:04 PM - Netherlands vs Mexico (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/40C1D0DE-B4F2-4C99-A667-2C3BEA38EE98/index.ll.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:04 PM - Chelsea (Porto) vs Arsenal (Draco) (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Valhalla Cup" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:04 PM - Chelsea (Porto) vs Arsenal (Draco) (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://cdn.vpplayer.tech/agmipoal/hub/A2B87A80-EDCF-4A88-9762-47A5952C9D62/index.ll.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:04 PM - France vs Germany (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:04 PM - France vs Germany (Stream SD [en])
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.vpplayer.tech/agmipoal/hub/51C3C5A8-F48B-4EC2-B380-D7712418C29B/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:05 PM - Udinese vs Frosinone (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC24 Serie" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:05 PM - Udinese vs Frosinone (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/tg-06/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:05 PM - Wolverhampton Wanderers vs Leicester City FC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 Premier" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:05 PM - Wolverhampton Wanderers vs Leicester City FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/tg-12/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:05 PM - Albirex Niigata vs Sagan Tosu (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 J1" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:05 PM - Albirex Niigata vs Sagan Tosu (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-21/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:05 PM - Melb. Victory vs Auckland FC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 A" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:05 PM - Melb. Victory vs Auckland FC (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-14/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:05 PM - Girona FC vs D Alavés (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:05 PM - Girona FC vs D Alavés (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-22/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:05 PM - Vasco da Gama vs Criciúma (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive EAFC25 Brasileiro Série" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:05 PM - Vasco da Gama vs Criciúma (Stream SD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referer=https://player.787200.com/
+#EXTVLCOPT:http-referrer=https://player.787200.com/
 #EXTVLCOPT:http-origin=https://player.787200.com
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://pull.wafrqa.com/live/gis-25/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:05 PM - Los Angeles Lakers vs Portland Trail Blazers (Stream SD [en])" group-title="E-Basketball - VS-FB Exclusive" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" live="true",[LIVE] 04:05 PM - Los Angeles Lakers vs Portland Trail Blazers (Stream SD [en])
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.vpplayer.tech/agmipoal/hub/48B682B8-2B7B-4D2A-ACAC-F055CFBBBBCC/index.ll.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:05 PM - Dep. La Guaira vs Caracas F.C. (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Liga" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:05 PM - Dep. La Guaira vs Caracas F.C. (Stream SD [en])
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.vpplayer.tech/agmipoal/hub/03FDB39C-A23D-4DEE-AD2E-D12A4102BE45/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:05 PM - Real Madrid vs Liverpool FC (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Champions" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:05 PM - Real Madrid vs Liverpool FC (Stream SD [en])
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.vpplayer.tech/agmipoal/hub/FED5D6EA-9F2E-4165-8847-DEAA690B3392/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:07 PM - United States (Alicia) vs Portugal (Lexi) (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Valkyrie" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:07 PM - United States (Alicia) vs Portugal (Lexi) (Stream SD [en])
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.vpplayer.tech/agmipoal/hub/1C838A9A-8C2C-4F64-8837-4737A9BED15C/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:07 PM - Napoli vs Roma (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Coppa" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:07 PM - Napoli vs Roma (Stream SD [en])
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.vpplayer.tech/agmipoal/hub/801EE849-4265-4450-9EE3-2EE4CB1A7F50/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:08 PM - England (Elizabeth) vs Argentina (Sofía) (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Absolute Legends eFootball" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:08 PM - England (Elizabeth) vs Argentina (Sofía) (Stream SD [en])
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.vpplayer.tech/agmipoal/hub/9B3EE2F4-F86E-4345-B63B-684ABFC700DC/index.ll.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 04:08 PM - England (Lucy) vs Argentina (july) (Stream SD [en])" group-title="E-Soccer - VS-FB Exclusive Valkyrie" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" live="true",[LIVE] 04:08 PM - England (Lucy) vs Argentina (july) (Stream SD [en])
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://player.787200.com/
+#EXTVLCOPT:http-origin=https://player.787200.com
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://cdn.vpplayer.tech/agmipoal/hub/69F03D81-4D95-4817-B0F2-FDC476BCE5E4/index.m3u8
