@@ -5,14 +5,12 @@ import re
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
-from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 import requests
 
 # ==================== CONFIGURATION ====================
 FEED_URL       = os.getenv("FEED_URL", "https://livelive24.com/test/ntv/ntv.json")
-API_PROXY_URL  = os.getenv("API_PROXY_URL", "https://livelive24.streamzlive.xyz/api.php")
 OUTPUT_M3U     = os.getenv("OUTPUT_M3U", "playlist.m3u")
 CACHE_JSON     = os.getenv("CACHE_JSON", "ntv_cache.json")
 TIMEZONE       = os.getenv("TIMEZONE", "Asia/Karachi")
@@ -104,45 +102,44 @@ def fetch_feed(url: str):
     return None
 
 
-def is_live_stream_available(proxy_url: str, raw_url: str) -> bool:
+def is_live_stream_available(raw_url: str, headers: dict) -> bool:
     """
     Used ONLY for LIVE events:
-      - Returns False (exclude) if upstream or proxy explicitly returns 404/410
+      - Returns False (exclude) if upstream explicitly returns 404/410
         or serves an empty / HTML 404 error body instead of a playlist/manifest.
       - Returns True (keep) if 200/206 with valid manifest OR 403/timeout from runner IP.
     """
-    for target in (proxy_url, raw_url):
-        if not target:
-            continue
-        try:
-            resp = requests.get(
-                target,
-                headers=STREAM_HEADERS,
-                timeout=8,
-                allow_redirects=True,
-                stream=True,
-            )
-            code = resp.status_code
-            if code in (404, 410):
-                resp.close()
-                return False
-            if code not in (200, 206):
-                resp.close()
-                continue
-
-            chunk = next(resp.iter_content(chunk_size=2048), b"")
+    if not raw_url:
+        return False
+    try:
+        resp = requests.get(
+            raw_url,
+            headers=headers,
+            timeout=8,
+            allow_redirects=True,
+            stream=True,
+        )
+        code = resp.status_code
+        if code in (404, 410):
             resp.close()
-            text = chunk.decode("utf-8", errors="ignore").lstrip()
-            if not text:
-                return False
+            return False
+        if code not in (200, 206):
+            resp.close()
+            return True
 
-            low = text.lower()
-            if low.startswith("<!doctype") or low.startswith("<html") or "404 not found" in low:
-                return False
-            if text.startswith("#EXTM3U") or "<MPD" in text or "<?xml" in text:
-                return True
-        except Exception:
-            continue
+        chunk = next(resp.iter_content(chunk_size=2048), b"")
+        resp.close()
+        text = chunk.decode("utf-8", errors="ignore").lstrip()
+        if not text:
+            return False
+
+        low = text.lower()
+        if low.startswith("<!doctype") or low.startswith("<html") or "404 not found" in low:
+            return False
+        if text.startswith("#EXTM3U") or "<MPD" in text or "<?xml" in text:
+            return True
+    except Exception:
+        return True
 
     return True
 
@@ -232,6 +229,21 @@ def resolve_event_logo(event: dict, src: dict) -> str:
     return CATEGORY_LOGOS["default"]
 
 
+def build_source_headers(src: dict) -> dict:
+    hdrs = dict(STREAM_HEADERS)
+    if isinstance(src.get("headers"), dict):
+        for k, v in src["headers"].items():
+            if v:
+                hdrs[str(k)] = str(v)
+    if src.get("referer"):
+        hdrs["Referer"] = str(src["referer"])
+    if src.get("origin"):
+        hdrs["Origin"] = str(src["origin"])
+    if src.get("userAgent") or src.get("user-agent"):
+        hdrs["User-Agent"] = str(src.get("userAgent") or src.get("user-agent"))
+    return hdrs
+
+
 def generate_playlist():
     events = fetch_feed(FEED_URL)
     if not isinstance(events, list):
@@ -266,15 +278,14 @@ def generate_playlist():
                 continue
             raw_url = str(src.get("url") or src.get("streamUrl") or "").strip()
             if raw_url and raw_url not in live_check_targets:
-                proxy_link = f"{API_PROXY_URL}?action=manifest&url={quote(raw_url, safe='')}"
-                live_check_targets[raw_url] = proxy_link
+                live_check_targets[raw_url] = build_source_headers(src)
 
     live_status_cache = {}
     if live_check_targets:
         with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
             futures = {
-                pool.submit(is_live_stream_available, proxy_url, raw_url): raw_url
-                for raw_url, proxy_url in live_check_targets.items()
+                pool.submit(is_live_stream_available, raw_url, hdrs): raw_url
+                for raw_url, hdrs in live_check_targets.items()
             }
             for fut in as_completed(futures):
                 raw_url = futures[fut]
@@ -346,7 +357,7 @@ def generate_playlist():
 
             ch_name = clean_m3u_text(src.get("channelName") or src.get("name") or f"Stream {idx + 1}")
             logo_url = resolve_event_logo(event, src)
-            proxy_link = f"{API_PROXY_URL}?action=manifest&url={quote(raw_url, safe='')}"
+            src_headers = build_source_headers(src)
 
             display_title = f"{status_badge} {time_str} - {title} ({ch_name})"
             lines.append(
@@ -354,7 +365,10 @@ def generate_playlist():
                 f'group-title="{group_title}" tvg-logo="{logo_url}" '
                 f'live="{is_live_attr}",{display_title}'
             )
-            lines.append(proxy_link)
+            for hk, hv in src_headers.items():
+                if hk.lower() in {"user-agent", "referer", "origin"}:
+                    lines.append(f"#EXTVLCOPT:http-{hk.lower()}={hv}")
+            lines.append(raw_url)
             ch_count += 1
             emitted_for_event += 1
 
