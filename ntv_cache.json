@@ -12,7 +12,7 @@
       {
         "source": "falcon",
         "id": "ic_5808382-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4660112.m3u8%3FtxSecret%3D002b30e2d4600de2383c7a29b064b7d2%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4660112.m3u8%3FtxSecret%3Ddc8cc28aacdf82d69c69b0f51d2a51e7%26txTime%3D6B21409E",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -30,7 +30,7 @@
       {
         "source": "falcon",
         "id": "ic_6204765-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4609732.m3u8%3FtxSecret%3D0971948c2317c219ff2ff1ffb7d3d643%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4609732.m3u8%3FtxSecret%3D6f66e2acfb32e395fdce576166abf53b%26txTime%3D6B21409E",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -48,7 +48,7 @@
       {
         "source": "falcon",
         "id": "ic_6229857-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4570784.m3u8%3FtxSecret%3Da851e1b4155350a87ec2c4d2152404e4%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4570784.m3u8%3FtxSecret%3D1df72a6dd657b0fc20d4a227139a3a3a%26txTime%3D6B21409E",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -66,7 +66,7 @@
       {
         "source": "falcon",
         "id": "ic_6199046-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673775.m3u8%3FtxSecret%3D3a6cf42d5ddd3edd7a0c253d8b82c474%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673775.m3u8%3FtxSecret%3Dd6dbba447cb71e08e2869c7b08e6e15d%26txTime%3D6B21409E",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -84,7 +84,7 @@
       {
         "source": "falcon",
         "id": "ic_6199058-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673765.m3u8%3FtxSecret%3D33d0a04fa0703217975997fdafc0d4bc%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-1-4673765.m3u8%3FtxSecret%3D35f3d8a890de2faed0d9921c77e7be6e%26txTime%3D6B21409E",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -102,7 +102,7 @@
       {
         "source": "falcon",
         "id": "ic_6204828-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3934959.m3u8%3FtxSecret%3Dcd7ee59e22ba3ddc47f38c368e03ae7d%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3934959.m3u8%3FtxSecret%3Dc60a2e1e2704b1ffcc24e9ad6edb8aff%26txTime%3D6B21409F",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -120,25 +120,7 @@
       {
         "source": "falcon",
         "id": "ic_6204833-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3934810.m3u8%3FtxSecret%3Daa44e2724a4d9e56777647d8f9befd80%26txTime%3D6B213EFA",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6224316",
-    "title": "Goyang Sono Skygunners vs Tainan TSG GhostHawks",
-    "category": "Basketball",
-    "tournament": "East Asia Basketball Super",
-    "date": 1797325800000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6224316-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3964334.m3u8%3FtxSecret%3D67614aa4f4cf28f14659af97d8e80427%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3934810.m3u8%3FtxSecret%3D60ef6fab95de73f880ca101aaf8c483d%26txTime%3D6B21409F",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -156,7 +138,7 @@
       {
         "source": "falcon",
         "id": "ic_6204766-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958961.m3u8%3FtxSecret%3D4502e6de9561813ed01d6550c7df6aa9%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958961.m3u8%3FtxSecret%3D95613d217cef76f87c78a17ab8b06b31%26txTime%3D6B21409F",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -174,7 +156,7 @@
       {
         "source": "falcon",
         "id": "ic_6204767-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958962.m3u8%3FtxSecret%3D2e0aceb01cc7ffd62c1e5d25d6c32ce0%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958962.m3u8%3FtxSecret%3De95b5742aa0153401f7c58deb9af8a71%26txTime%3D6B21409F",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -192,7 +174,7 @@
       {
         "source": "falcon",
         "id": "ic_6204768-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958963.m3u8%3FtxSecret%3D6262b3c20792aa55384040874b1d136a%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958963.m3u8%3FtxSecret%3Deeb5c9e692973d045c628b9c52f95236%26txTime%3D6B21409F",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -210,7 +192,25 @@
       {
         "source": "falcon",
         "id": "ic_6204769-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958964.m3u8%3FtxSecret%3D8c64c8cab6a1064e3401e9cf523e91aa%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3958964.m3u8%3FtxSecret%3D2dad17cbd716efc4181af11f13a479fd%26txTime%3D6B21409F",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6204770",
+    "title": "Hubei Cultural Tourism vs Hangzhou Jingwei",
+    "category": "Basketball",
+    "tournament": "China",
+    "date": 1797330600000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6204770-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3960599.m3u8%3FtxSecret%3D0f065141be72bdb3d7d03c24e540b2ef%26txTime%3D6B21409F",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -228,7 +228,7 @@
       {
         "source": "falcon",
         "id": "ic_6204771-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3960600.m3u8%3FtxSecret%3D7ab4ec3c3b8a2f285d95e476496bb37e%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3960600.m3u8%3FtxSecret%3Dac2b3847fd24c2bf6bdbfd6dfdb164ee%26txTime%3D6B21409F",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -246,7 +246,7 @@
       {
         "source": "falcon",
         "id": "ic_6004426-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3941169.m3u8%3FtxSecret%3D1863e4baf49a6ad539174e654a897eeb%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3941169.m3u8%3FtxSecret%3D5dbe2afcc8fa2f66d4728c16c3c2bb05%26txTime%3D6B21409F",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -264,7 +264,7 @@
       {
         "source": "falcon",
         "id": "ic_6004427-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3941170.m3u8%3FtxSecret%3D59770ec5282704ceba46d504a3e7ecf7%26txTime%3D6B213EFA",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-2-3941170.m3u8%3FtxSecret%3D614aee0d04ea6f574b67924e760b00ff%26txTime%3D6B21409F",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -282,349 +282,7 @@
       {
         "source": "falcon",
         "id": "ic_6244054-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-3-5577725.m3u8%3FtxSecret%3D1a1b6baa3e3f11562860b59675c00a3d%26txTime%3D6B213EFA",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263914",
-    "title": "Beijing FC vs Qingdao Hainiu",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC24",
-    "date": 1797330900000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263914-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Ftg-07%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263833",
-    "title": "ACF Fiorentina vs Parma Calcio",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC25 Serie",
-    "date": 1797330900000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263833-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-26%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263976",
-    "title": "Vegalta Sendai vs Tokushima Vortis",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive J1",
-    "date": 1797331106000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263976-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FDE54F27E-0DAF-4D38-8389-0DAE11274390%2Findex.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263814",
-    "title": "Real Madrid (Carlos Navas) vs Bayern (Amaya Liu)",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive Absolute Legends eFootball",
-    "date": 1797331140000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263814-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FBC21CFF1-C925-4916-BA03-3BED488603FD%2Findex.ll.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263816",
-    "title": "Spain vs Mexico",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive Absolute Legends eFootball",
-    "date": 1797331140000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263816-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F990206DF-C155-4572-BD68-F829F4E85B26%2Findex.ll.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263983",
-    "title": "Chapecoense vs Athletico-PR",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive Copa do",
-    "date": 1797331151000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263983-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FA0A4AFEB-8144-4881-8135-957E4380AC12%2Findex.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263982",
-    "title": "Fenerbahce vs Alanyaspor",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive Turkish",
-    "date": 1797331170000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263982-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F2B23CB04-0F4B-46D7-B720-09C63BCF94CE%2Findex.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263985",
-    "title": "Independiente vs Bahia",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive Copa",
-    "date": 1797331176000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263985-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F80617305-4FBF-4301-B23E-71F5734F027A%2Findex.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263862",
-    "title": "United States vs Paraguay",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC25 World Cup",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263862-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-27%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6264020",
-    "title": "Iraq vs Portugal",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC25 World Cup",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6264020-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-08%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6264021",
-    "title": "Arsenal FC vs Brentford FC",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC24 Premier",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6264021-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-01%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263926",
-    "title": "Union Berlin vs SC Freiburg",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC24",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263926-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Ftg-02%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263935",
-    "title": "New England vs SJ Earthquakes",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC24 Major League",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263935-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-04%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263860",
-    "title": "Al Hilal vs Damac FC",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC24 Roshn Saudi",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263860-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-34%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263844",
-    "title": "FC Barcelona vs Real Betis",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC24",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263844-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-31%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6264018",
-    "title": "Changchun Yatai vs SZ Peng City",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC25",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6264018-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-11%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263863",
-    "title": "M'Gladbach vs SV Werder Bremen",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC25",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263863-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-17%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263928",
-    "title": "Jeju United FC vs Daejeon Hana",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive EAFC25 K League",
-    "date": 1797331200000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263928-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-29%2Fplaylist.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263988",
-    "title": "Real Madrid vs Atlético de Madrid",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive Copa del",
-    "date": 1797331255000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263988-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F6A80C080-403A-41CF-84C7-11619814C2D8%2Findex.m3u8",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Flive.vivo155.com%2Flive%2Fsd-3-5577725.m3u8%3FtxSecret%3Dd8bf6ba82226b0c30ca7a05100cabf9d%26txTime%3D6B2140A0",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -643,42 +301,6 @@
         "source": "falcon",
         "id": "ic_6264013-ch1",
         "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F64478FC4-908A-4451-86C3-B3E9DDC094A8%2Findex.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263829",
-    "title": "Paris Saint-Germain vs Liverpool",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive Absolute Legends eFootball",
-    "date": 1797331380000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263829-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F57211266-E74D-4CDA-BB6F-BB558DE49F93%2Findex.ll.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
-    "id": "ic_6263828",
-    "title": "Portugal (Manuel) vs Netherlands (Anne)",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive Absolute Legends eFootball",
-    "date": 1797331380000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6263828-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F51F22180-17B7-4853-A618-D13748EFA62A%2Findex.ll.m3u8",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -828,24 +450,6 @@
     ]
   },
   {
-    "id": "ic_6264216",
-    "title": "Everton (Nyvex) vs Crystal Palace (Skillz)",
-    "category": "E-Soccer",
-    "tournament": "VS-FB Exclusive Valhalla Cup",
-    "date": 1797331560000,
-    "popular": false,
-    "live": true,
-    "status": "live",
-    "sources": [
-      {
-        "source": "falcon",
-        "id": "ic_6264216-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FA8A4E3E9-7FFE-4103-8D53-3296FF8619A5%2Findex.ll.m3u8",
-        "channelName": "Stream SD [en]"
-      }
-    ]
-  },
-  {
     "id": "ic_6263845",
     "title": "France vs Argentina",
     "category": "E-Soccer",
@@ -954,6 +558,24 @@
     ]
   },
   {
+    "id": "ic_6264195",
+    "title": "Tianjin JMT FC vs Henan FC",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive EAFC25",
+    "date": 1797331800000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264195-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Ftg-11%2Fplaylist.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
     "id": "ic_6264168",
     "title": "Argentinos Jrs. vs Newell's",
     "category": "E-Soccer",
@@ -990,6 +612,24 @@
     ]
   },
   {
+    "id": "ic_6264080",
+    "title": "Paris SG vs Bayern",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Champions",
+    "date": 1797331850000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264080-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FFED5D6EA-9F2E-4165-8847-DEAA690B3392%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
     "id": "ic_6263868",
     "title": "England (Elizabeth) vs Germany (Thomas)",
     "category": "E-Soccer",
@@ -1008,37 +648,289 @@
     ]
   },
   {
-    "id": "ic_6263609",
-    "title": "Shanghai Sharks vs Liaoning Flying Leopards",
-    "category": "E-Basketball",
-    "tournament": "VS-FB Exclusive",
-    "date": 1797330291000,
+    "id": "ic_6264079",
+    "title": "Inter vs Milan",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Coppa",
+    "date": 1797331896000,
     "popular": false,
     "live": true,
     "status": "live",
     "sources": [
       {
         "source": "falcon",
-        "id": "ic_6263609-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F2B1DE9C3-E59B-42BA-991F-AC20B8433191%2Findex.ll.m3u8",
+        "id": "ic_6264079-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F801EE849-4265-4450-9EE3-2EE4CB1A7F50%2Findex.m3u8",
         "channelName": "Stream SD [en]"
       }
     ]
   },
   {
-    "id": "ic_6263649",
-    "title": "Canada vs United States",
-    "category": "E-Basketball",
-    "tournament": "VS-FB Exclusive FIBA",
-    "date": 1797330358000,
+    "id": "ic_6264268",
+    "title": "United States (Alicia) vs Portugal (Lexi)",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Valkyrie",
+    "date": 1797331980000,
     "popular": false,
     "live": true,
     "status": "live",
     "sources": [
       {
         "source": "falcon",
-        "id": "ic_6263649-ch1",
-        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F565C9C03-4340-4734-AF9F-5B8B815B66A0%2Findex.ll.m3u8",
+        "id": "ic_6264268-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F1C838A9A-8C2C-4F64-8837-4737A9BED15C%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264121",
+    "title": "Grêmio vs Atlético-GO",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Copa do",
+    "date": 1797332065000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264121-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FA0A4AFEB-8144-4881-8135-957E4380AC12%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264100",
+    "title": "Yokohama F･M vs H.Consa.Sapporo",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive J1",
+    "date": 1797332081000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264100-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FDE54F27E-0DAF-4D38-8389-0DAE11274390%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263986",
+    "title": "Fluminense vs Newell's",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Copa",
+    "date": 1797332089000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263986-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F80617305-4FBF-4301-B23E-71F5734F027A%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264271",
+    "title": "France (Quinnie) vs Argentina (july)",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Valkyrie",
+    "date": 1797332100000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264271-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F69F03D81-4D95-4817-B0F2-FDC476BCE5E4%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263916",
+    "title": "Meizhou Hakka FC vs Shanghai Shenhua",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive EAFC24",
+    "date": 1797332100000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263916-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Ftg-07%2Fplaylist.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263907",
+    "title": "VfB Stuttgart vs Atlético de Madrid",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive EAFC24 Champions",
+    "date": 1797332100000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263907-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Ftg-01%2Fplaylist.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264197",
+    "title": "Venezia vs Latium",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive EAFC25 Serie",
+    "date": 1797332100000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264197-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-26%2Fplaylist.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264198",
+    "title": "Stade Brestois 29 vs Montpellier HSC",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive EAFC25 Ligue",
+    "date": 1797332100000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264198-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fpull.wafrqa.com%2Flive%2Fgis-24%2Fplaylist.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263889",
+    "title": "Paris Saint-Germain (Bella Neko) vs Barcelona (Poppy)",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Absolute Legends eFootball",
+    "date": 1797332160000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263889-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FBC21CFF1-C925-4916-BA03-3BED488603FD%2Findex.ll.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263888",
+    "title": "Spain vs Germany",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Absolute Legends eFootball",
+    "date": 1797332160000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263888-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F990206DF-C155-4572-BD68-F829F4E85B26%2Findex.ll.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264274",
+    "title": "Mönchengladbach (Fede) vs RB Leipzig (holis)",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Valhalla",
+    "date": 1797332160000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264274-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F906A4E41-94C3-4A41-943E-8B15331A0F22%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264275",
+    "title": "Frankfurt (Antonio) vs Freiburg (Hurricane)",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Valhalla",
+    "date": 1797332160000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264275-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F010ABA4F-D523-4A4E-B4E3-A2FEFD9FC35B%2Findex.ll.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264124",
+    "title": "Galatasaray vs Başakşehir FK",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Turkish",
+    "date": 1797332202000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264124-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F2B23CB04-0F4B-46D7-B720-09C63BCF94CE%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264156",
+    "title": "Barca eSports vs Atlético de Madrid",
+    "category": "E-Soccer",
+    "tournament": "VS-FB Exclusive Copa del",
+    "date": 1797332238000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264156-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F6A80C080-403A-41CF-84C7-11619814C2D8%2Findex.m3u8",
         "channelName": "Stream SD [en]"
       }
     ]
@@ -1165,6 +1057,114 @@
         "source": "falcon",
         "id": "ic_6263683-ch1",
         "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F525F0B20-EEE5-4E55-8444-47D610EBE059%2Findex.ll.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263772",
+    "title": "Budućnost Voli Podgorica vs Crvena Zvezda",
+    "category": "E-Basketball",
+    "tournament": "VS-FB Exclusive",
+    "date": 1797331862000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263772-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FF155E253-C562-4626-8DED-5DE90EAF9CD5%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263734",
+    "title": "Finland vs Sweden",
+    "category": "E-Basketball",
+    "tournament": "VS-FB Exclusive FIBA",
+    "date": 1797331882000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263734-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2FDEEEC999-A99D-4373-AB40-523A9EFEB9E3%2Findex.ll.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263741",
+    "title": "Zhejiang Chouzhou vs Xinjiang",
+    "category": "E-Basketball",
+    "tournament": "VS-FB Exclusive",
+    "date": 1797331968000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263741-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F2B1DE9C3-E59B-42BA-991F-AC20B8433191%2Findex.ll.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263779",
+    "title": "Brazil vs Argentina",
+    "category": "E-Basketball",
+    "tournament": "VS-FB Exclusive FIBA",
+    "date": 1797332057000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263779-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F565C9C03-4340-4734-AF9F-5B8B815B66A0%2Findex.ll.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6263922",
+    "title": "Brooklyn Nets (Tyler) vs Golden State Warriors (Larry)",
+    "category": "E-Basketball",
+    "tournament": "VS-FB Exclusive Valhalla",
+    "date": 1797332340000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6263922-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F80C8A59A-7D36-4A43-901F-96193260AC56%2Findex.m3u8",
+        "channelName": "Stream SD [en]"
+      }
+    ]
+  },
+  {
+    "id": "ic_6264314",
+    "title": "New York Knicks (Devin) vs Los Angeles Lakers (Jimmy)",
+    "category": "E-Basketball",
+    "tournament": "VS-FB Exclusive Valhalla",
+    "date": 1797332340000,
+    "popular": false,
+    "live": true,
+    "status": "live",
+    "sources": [
+      {
+        "source": "falcon",
+        "id": "ic_6264314-ch1",
+        "url": "https://livelive24.com/test.html?url=https%3A%2F%2Fcdn.vpplayer.tech%2Fagmipoal%2Fhub%2F9909E3DA-BF92-43D7-A6F6-66288C6F2CB3%2Findex.ll.m3u8",
         "channelName": "Stream SD [en]"
       }
     ]
