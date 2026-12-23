@@ -1,9 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-name="[LIVE] 01:00 PM - Yangon United FC (w) vs Myawady FC (w) (Stream SD [en])" group-title="Soccer - Myanmar League" tvg-logo="https://a.espncdn.com/i/leaguelogos/soccer/500/2.png" http-referrer="https://player.787200.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" live="true",[LIVE] 01:00 PM - Yangon United FC (w) vs Myawady FC (w) (Stream SD [en])
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://player.787200.com/
-#EXTVLCOPT:http-origin=https://player.787200.com
-https://live.vivo155.com/live/sd-1-4682633.m3u8?txSecret=221483fd35060cc210e5bc1ad47db678&txTime=6B2BB8B2|Referer=https://player.787200.com/&Origin=https://player.787200.com&User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F158.0.0.0%20Safari%2F537.36
 #EXTINF:-1 tvg-id="" tvg-name="[LIVE] 01:06 PM - Melbourne United vs Cairns Taipans (Stream HD [en])" group-title="Basketball - Australia" tvg-logo="https://a.espncdn.com/i/teamlogos/leagues/500/nba.png" http-referrer="https://player.787200.com/" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" live="true",[LIVE] 01:06 PM - Melbourne United vs Cairns Taipans (Stream HD [en])
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://player.787200.com/
